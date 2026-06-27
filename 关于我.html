@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>关于我</title>
+	</head><style type="text/css">
+		/*全局初始化，和首页保持一致*/
+		*{
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+			font-family: "Microsoft Yahei",sans-serif;
+		}
+		/*导航样式和首页一模一样*/
+		nav {
+			width: 100%;
+			height: 60px;
+			background-color: #f5efe6;
+			box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+		}
+		.dao {
+			width: 100%;
+			height: 100%;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			gap: 40px;
+		}
+		li {
+			list-style: none;
+		}
+		li a {
+			display: inline-block;
+			width: 120px;
+			line-height: 40px;
+			background-color: #ffe8d4;
+			text-align: center;
+			text-decoration: none;
+			color: #333;
+			font-size: 15px;
+			border-radius: 6px;
+			transition: all 0.3s ease;
+		}
+		li a:hover {
+			background-color: #ffc89c;
+			color: #fff;
+			transform: translateY(-2px);
+		}
+		/*当前页面导航高亮*/
+		.dao li:nth-child(2) a{
+			background-color: #ffc89c;
+			color:#fff;
+		}
+		/*关于我主体内容*/
+		.about-box{
+			width:1000px;
+			margin:60px auto;
+			padding:40px;
+			background:#fff8ef;
+			border-radius:12px;
+			box-shadow:0 1px 12px #eee;
+		}
+		.about-box h2{
+			text-align:center;
+			color:#444;
+			margin-bottom:30px;
+			font-size: 60px;
+			
+		}
+		.about-box p{
+			font-size:40px;
+			color:#555;
+			line-height:2;
+			margin-bottom:15px;
+		}
+	</style>
+</head>
+<body>
+	<!--导航栏-->
+	<nav>
+		<ul class="dao">
+			<li><a href="index.html">首页</a></li>
+			<li><a href="关于我.html">关于我</a></li>
+			<li><a href="精选作品.html">精选作品</a></li>
+			<li><a href="思考笔记.html">思考笔记</a></li>
+			<li><a href="联系我.html">联系我</a></li>
+		</ul>
+	</nav>
+
+	<!--个人介绍内容-->
+	<div class="about-box">
+		<h2>个人简介</h2>
+		<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;校园生活中，我始终以踏实认真的态度面对日常学习与集体活动，积极参与课堂实训、小组合作作业，在一次次交流协作中锻炼沟通能力与做事耐心，丰富了自身的校园阅历。</p>
+		<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;学习网页设计是我现阶段的主要成长方向，从初识HTML标签、理解基础语法，到慢慢钻研CSS样式、Flex弹性布局，遇到布局错乱、样式失调的问题时反复调试、查阅总结，循序渐进夯实编程基础，养成多动手、多复盘的学习习惯。</p>
+		<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;我的人生目标是深耕前端设计领域，不断打磨审美与代码能力，用美观实用的页面落地创意，未来依靠扎实的专业技能从事网页相关工作，持续学习新技术，在热爱的行业稳步成长，不断实现自我价值。</p>
+	</div>
+	<body>
+	</body>
+</html>
